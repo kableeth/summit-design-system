@@ -1,0 +1,49 @@
+{
+  "$schema": "informal \u2014 brand tokens for The Summit All Seasons Market",
+  "brand": {
+    "teal": {
+      "value": "#005D7D",
+      "pantone": "7699 CP",
+      "role": "primary brand color"
+    },
+    "light-base": {
+      "value": "#F4F5F5",
+      "pantone": null,
+      "role": "page background / light base"
+    },
+    "cta-red": {
+      "value": "#E43C49",
+      "pantone": null,
+      "role": "call to action",
+      "note": "RECOVERED. The style guide prints #F4F5F5 for this swatch, which is a copy-paste of the light-base hex. #E43C49 was sampled from the swatch artwork itself."
+    }
+  },
+  "seasonal": {
+    "spring-green": {
+      "value": "#78952C",
+      "pantone": "7495 C"
+    },
+    "summer-yellow": {
+      "value": "#FDBA12",
+      "pantone": "7408 C"
+    },
+    "fall-orange": {
+      "value": "#F99D2A",
+      "pantone": "1375 CP"
+    },
+    "winter-teal": {
+      "value": "#005356",
+      "pantone": "323 CP"
+    }
+  },
+  "legacy_shopify": {
+    "_comment": "What the live Shopify theme actually renders today. Kept for parity checking, NOT for building. See OPEN-QUESTIONS.md item 1.",
+    "teal": "#275B7A",
+    "light-base": "#F6F8F8",
+    "button-red": "#D24A4F",
+    "circle-button-red": "#E53544",
+    "success": "#307A07",
+    "warning": "#ED8A00",
+    "error": "#CB2B2B"
+  }
+}

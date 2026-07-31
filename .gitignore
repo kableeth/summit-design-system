@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# Commercial font binaries — not redistributed via this public repo.
+# See brand/fonts/LICENSING.md. Obtain from the brand designer.
+*.ttf
+*.otf
+*.woff
+*.woff2

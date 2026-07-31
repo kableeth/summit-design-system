@@ -1,0 +1,48 @@
+/* The Summit All Seasons Market — design tokens
+ * Source: TheSummit_AllSeasonsMarket_BrandsStyleGuide (brand/style-guide/)
+ * Every value traces to reference/provenance.md.
+ * DO NOT hand-edit downstream copies — change here and re-sync.
+ */
+
+:root {
+  /* --- brand ------------------------------------------------------- */
+  --summit-teal:        #005D7D;  /* Pantone 7699 CP — primary */
+  --summit-light-base:  #F4F5F5;  /* page background */
+  --summit-cta:         #E43C49;  /* call to action — see provenance note */
+  --summit-white:       #FFFFFF;
+
+  /* --- seasonal ----------------------------------------------------
+   * Exactly one is active site-wide at a time. The season swaps the
+   * accent; it must never swap --summit-teal or --summit-cta.       */
+  --summit-spring:      #78952C;  /* Pantone 7495 C  */
+  --summit-summer:      #FDBA12;  /* Pantone 7408 C  */
+  --summit-fall:        #F99D2A;  /* Pantone 1375 CP */
+  --summit-winter:      #005356;  /* Pantone 323 CP  */
+  --summit-season:      var(--summit-summer);  /* set per season */
+
+  /* --- type -------------------------------------------------------- */
+  --font-heading:  "5th Avenue", Georgia, "Times New Roman", serif;
+  --font-body:     "Visby CF", system-ui, -apple-system, sans-serif;
+
+  --heading-case:      none;      /* Title Case, set in content */
+  --subtitle-case:     uppercase;
+  --subtitle-tracking: 0.2em;
+  --body-size:         16px;
+  --body-case:         none;
+
+  /* --- surfaces ----------------------------------------------------- */
+  --surface-light: var(--summit-light-base);
+  --surface-dark:  var(--summit-teal);
+  --text-on-light: var(--summit-teal);
+  --text-on-dark:  var(--summit-light-base);
+}
+
+/* Season themes — apply one to <html> */
+[data-season="spring"] { --summit-season: var(--summit-spring); }
+[data-season="summer"] { --summit-season: var(--summit-summer); }
+[data-season="fall"]   { --summit-season: var(--summit-fall);   }
+[data-season="winter"] { --summit-season: var(--summit-winter); }
+
+/* Font faces are intentionally NOT declared here.
+ * See brand/fonts/LICENSING.md — webfont rights must be confirmed
+ * before any @font-face rule ships. */

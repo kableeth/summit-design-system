@@ -1,0 +1,46 @@
+{
+  "families": {
+    "heading": {
+      "name": "5th Avenue",
+      "foundry": "50Fox",
+      "usage": "headlines",
+      "case": "Title Case",
+      "files": [
+        "brand/fonts/5thAvenue.ttf"
+      ]
+    },
+    "subtitle": {
+      "name": "Visby CF Bold",
+      "foundry": "Connary Fagen",
+      "usage": "subtitles",
+      "case": "ALL CAPS",
+      "tracking": "200 (guide units) \u2014 0.2em web equivalent",
+      "files": [
+        "brand/fonts/VisbyCF-Bold.ttf"
+      ]
+    },
+    "body": {
+      "name": "Visby CF",
+      "foundry": "Connary Fagen",
+      "usage": "body text",
+      "case": "Sentence case",
+      "weight_available": "Medium (500) only \u2014 see OPEN-QUESTIONS.md item 2",
+      "files": [
+        "brand/fonts/VisbyCF-Medium.ttf"
+      ]
+    },
+    "unaccounted": {
+      "name": "LouiseWalker Serif",
+      "usage": "UNKNOWN \u2014 not in the style guide, but deployed on the live Shopify theme"
+    }
+  },
+  "sizes": {
+    "body-mobile": "16px",
+    "body-desktop": "16px",
+    "_source": "live Shopify theme settings; the style guide specifies no sizes"
+  },
+  "fallbacks": {
+    "heading": "Georgia, 'Times New Roman', serif",
+    "body": "system-ui, -apple-system, sans-serif"
+  }
+}
